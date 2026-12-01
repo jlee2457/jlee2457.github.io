@@ -1,0 +1,562 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trip//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dec–Jan trip
+X-WR-TIMEZONE:America/Toronto
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:exam-me353@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261210T210000Z
+DTEND:20261210T233000Z
+SUMMARY:ME 353 final (Heat Transfer 1)
+DESCRIPTION:End time assumed (2.5 h). Check the official exam schedule.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ME 353 final (Heat Transfer 1)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-me362@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261212T173000Z
+DTEND:20261212T200000Z
+SUMMARY:ME 362 final (Fluid Mechanics 2)
+DESCRIPTION:End time assumed (2.5 h). Check the official exam schedule.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ME 362 final (Fluid Mechanics 2)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-me360@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261214T210000Z
+DTEND:20261214T233000Z
+SUMMARY:ME 360 final (Intro to Control Systems)
+DESCRIPTION:End time assumed (2.5 h). Check the official exam schedule.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ME 360 final (Intro to Control Systems)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-mse261@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261218T003000Z
+DTEND:20261218T030000Z
+SUMMARY:MSE 261 final
+DESCRIPTION:End time assumed (2.5 h). Check the official exam schedule.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:MSE 261 final
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-me322@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261221T210000Z
+DTEND:20261221T233000Z
+SUMMARY:ME 322 final (Mechanical Design 1)
+DESCRIPTION:End time assumed (2.5 h). Check the official exam schedule.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ME 322 final (Mechanical Design 1)
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:london@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:London\, ON storage run
+LOCATION:London\, ON
+DESCRIPTION:About 110 km and 1¼ h each way.\n\nOpen the route in Apple Ma
+ ps:\nhttps://maps.apple.com/?saddr=Waterloo%2C%20ON&daddr=London%2C%20ON&
+ daddr=Waterloo%2C%20ON&dirflg=d
+URL:https://maps.apple.com/?saddr=Waterloo%2C%20ON&daddr=London%2C%20ON&da
+ ddr=Waterloo%2C%20ON&dirflg=d
+END:VEVENT
+BEGIN:VEVENT
+UID:choir@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261206T180000Z
+DTEND:20261207T000000Z
+SUMMARY:Church choir
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Church choir
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pack@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Pack + clean room (between finals)
+DESCRIPTION:Study ME 322 in between. Load most of the car the evening of D
+ ec 21.
+END:VEVENT
+BEGIN:VEVENT
+UID:drive-dec22@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Drive: Waterloo → Chicago → Eau Claire
+DESCRIPTION:9:00 ET leave Waterloo · ~11:00 Blue Water Bridge (enter US a
+ s a visitor) · lunch in the car · ~4–6 pm CT Chicago: Christkindlmark
+ et\, Garrett Popcorn\, Macy's Frango · ~11:15 pm CT check in Eau Claire\
+ , WI. ≈ 1\,265 km.\n\nOpen the route in Apple Maps:\nhttps://maps.apple
+ .com/?saddr=Waterloo%2C%20ON&daddr=Blue%20Water%20Bridge%2C%20Sarnia%2C%2
+ 0ON&daddr=Lansing%2C%20MI&daddr=Daley%20Plaza%2C%2050%20W%20Washington%20
+ St%2C%20Chicago%2C%20IL&daddr=Madison%2C%20WI&daddr=Eau%20Claire%2C%20WI&
+ dirflg=d
+URL:https://maps.apple.com/?saddr=Waterloo%2C%20ON&daddr=Blue%20Water%20Br
+ idge%2C%20Sarnia%2C%20ON&daddr=Lansing%2C%20MI&daddr=Daley%20Plaza%2C%205
+ 0%20W%20Washington%20St%2C%20Chicago%2C%20IL&daddr=Madison%2C%20WI&daddr=
+ Eau%20Claire%2C%20WI&dirflg=d
+END:VEVENT
+BEGIN:VEVENT
+UID:dec22-leave@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261222T140000Z
+DTEND:20261222T141500Z
+SUMMARY:Leave Waterloo
+LOCATION:Waterloo\, ON
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave Waterloo
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dec22-border@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261222T160000Z
+DTEND:20261222T163000Z
+SUMMARY:Blue Water Bridge → US
+LOCATION:Blue Water Bridge\, Sarnia\, ON
+DESCRIPTION:Passport. Enter as a visitor.
+END:VEVENT
+BEGIN:VEVENT
+UID:dec22-chicago@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261222T220000Z
+DTEND:20261223T000000Z
+SUMMARY:Chicago gifts: Christkindlmarket\, Garrett\, Macy's
+LOCATION:Daley Plaza\, 50 W Washington St\, Chicago\, IL
+DESCRIPTION:Garrett Popcorn 26 W Randolph · Frango mints at Macy's on Sta
+ te · dinner at the market.
+END:VEVENT
+BEGIN:VEVENT
+UID:dec22-sleep@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261223T050000Z
+DTEND:20261223T053000Z
+SUMMARY:Check in · Eau Claire\, WI
+LOCATION:Eau Claire\, WI
+END:VEVENT
+BEGIN:VEVENT
+UID:drive-dec23@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Drive: Twin Cities → Fargo → Winnipeg
+DESCRIPTION:7:30 leave Eau Claire · 9:00 Cathedral of Saint Paul · 9:30 
+ Minnehaha Falls · 10:30 Mall of America · lunch in the car · 3:00 Farg
+ o woodchipper + fuel · ~6:00 Emerson border (CAN$200 limit\, declare gif
+ ts unwrapped) · ~7:30 pm arrive Winnipeg. All CT.\n\nOpen the route in A
+ pple Maps:\nhttps://maps.apple.com/?saddr=Eau%20Claire%2C%20WI&daddr=Cath
+ edral%20of%20Saint%20Paul%2C%20239%20Selby%20Ave%2C%20St%20Paul%2C%20MN&d
+ addr=Minnehaha%20Falls%2C%204801%20S%20Minnehaha%20Dr%2C%20Minneapolis%2C
+ %20MN&daddr=Mall%20of%20America%2C%20Bloomington%2C%20MN&daddr=Fargo-Moor
+ head%20Visitors%20Center%2C%202001%2044th%20St%20S%2C%20Fargo%2C%20ND&dad
+ dr=Emerson%2C%20MB&daddr=Winnipeg%2C%20MB&dirflg=d
+URL:https://maps.apple.com/?saddr=Eau%20Claire%2C%20WI&daddr=Cathedral%20o
+ f%20Saint%20Paul%2C%20239%20Selby%20Ave%2C%20St%20Paul%2C%20MN&daddr=Minn
+ ehaha%20Falls%2C%204801%20S%20Minnehaha%20Dr%2C%20Minneapolis%2C%20MN&dad
+ dr=Mall%20of%20America%2C%20Bloomington%2C%20MN&daddr=Fargo-Moorhead%20Vi
+ sitors%20Center%2C%202001%2044th%20St%20S%2C%20Fargo%2C%20ND&daddr=Emerso
+ n%2C%20MB&daddr=Winnipeg%2C%20MB&dirflg=d
+END:VEVENT
+BEGIN:VEVENT
+UID:dec23-leave@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261223T133000Z
+DTEND:20261223T134500Z
+SUMMARY:Leave Eau Claire
+LOCATION:Eau Claire\, WI
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave Eau Claire
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dec23-cathedral@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261223T150000Z
+DTEND:20261223T153000Z
+SUMMARY:Cathedral of Saint Paul
+LOCATION:239 Selby Ave\, St Paul\, MN
+END:VEVENT
+BEGIN:VEVENT
+UID:dec23-falls@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261223T153000Z
+DTEND:20261223T163000Z
+SUMMARY:Minnehaha Falls (frozen)
+LOCATION:4801 S Minnehaha Dr\, Minneapolis\, MN
+DESCRIPTION:View from the footbridge or overlook\, not the base.
+END:VEVENT
+BEGIN:VEVENT
+UID:dec23-moa@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261223T163000Z
+DTEND:20261223T173000Z
+SUMMARY:Mall of America: Love from Minnesota
+LOCATION:Mall of America\, Bloomington\, MN
+END:VEVENT
+BEGIN:VEVENT
+UID:dec23-fargo@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261223T210000Z
+DTEND:20261223T213000Z
+SUMMARY:Fargo woodchipper + fuel
+LOCATION:Fargo-Moorhead Visitors Center\, 2001 44th St S\, Fargo\, ND
+DESCRIPTION:I-94 exit 348\, open 9 am – 4 pm. Fill the tank.
+END:VEVENT
+BEGIN:VEVENT
+UID:dec23-border@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261223T234500Z
+DTEND:20261224T001500Z
+SUMMARY:Emerson border: declare gifts
+LOCATION:Emerson\, MB
+DESCRIPTION:Out ~32 h → CAN$200 limit\; over it\, duty and tax on everyt
+ hing.
+END:VEVENT
+BEGIN:VEVENT
+UID:dec23-arrive@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261224T013000Z
+DTEND:20261224T020000Z
+SUMMARY:Arrive Winnipeg
+LOCATION:Winnipeg\, MB
+END:VEVENT
+BEGIN:VEVENT
+UID:winnipeg@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261226
+TRANSP:TRANSPARENT
+SUMMARY:Christmas in Winnipeg
+LOCATION:Winnipeg\, MB
+DESCRIPTION:Evening of the 25th: fill the tank\, pack the car\, check the 
+ Trans-Canada forecast.
+END:VEVENT
+BEGIN:VEVENT
+UID:drive-dec26@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+TRANSP:TRANSPARENT
+SUMMARY:Drive: Winnipeg → Lethbridge
+DESCRIPTION:7:30 CT leave Winnipeg · Brandon · ~1:45 lunch Regina · ~5:
+ 00 Swift Current go/no-go (sleep there if tired) · Medicine Hat dinner 
+ · ~9:00 pm MT arrive Lethbridge. ≈ 1\,210 km.\n\nOpen the route in App
+ le Maps:\nhttps://maps.apple.com/?saddr=Winnipeg%2C%20MB&daddr=Brandon%2C
+ %20MB&daddr=Regina%2C%20SK&daddr=Swift%20Current%2C%20SK&daddr=Medicine%2
+ 0Hat%2C%20AB&daddr=Lethbridge%2C%20AB&dirflg=d
+URL:https://maps.apple.com/?saddr=Winnipeg%2C%20MB&daddr=Brandon%2C%20MB&d
+ addr=Regina%2C%20SK&daddr=Swift%20Current%2C%20SK&daddr=Medicine%20Hat%2C
+ %20AB&daddr=Lethbridge%2C%20AB&dirflg=d
+END:VEVENT
+BEGIN:VEVENT
+UID:dec26-leave@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261226T133000Z
+DTEND:20261226T134500Z
+SUMMARY:Leave Winnipeg
+LOCATION:Winnipeg\, MB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave Winnipeg
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dec26-check@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261226T230000Z
+DTEND:20261226T233000Z
+SUMMARY:Swift Current: fuel + go / no-go
+LOCATION:Swift Current\, SK
+END:VEVENT
+BEGIN:VEVENT
+UID:dec26-arrive@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20261227T040000Z
+DTEND:20261227T043000Z
+SUMMARY:Arrive Lethbridge
+LOCATION:Lethbridge\, AB
+END:VEVENT
+BEGIN:VEVENT
+UID:lethbridge@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Lethbridge with family
+LOCATION:Lethbridge\, AB
+END:VEVENT
+BEGIN:VEVENT
+UID:insurer@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Call car insurer: US coverage Jan–Aug\, in writing
+DESCRIPTION:Ask about duration\, commuting use\, $2M liability\, pink card
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:carservice@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Car service + buy snow chains (test-fit)
+DESCRIPTION:Oil\, tires\, −40° washer fluid\, wipers.
+END:VEVENT
+BEGIN:VEVENT
+UID:j1folder@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Paperwork folder + book hotels
+DESCRIPTION:Passport and program paperwork in one folder. Book Pocatello +
+  Winnemucca (refundable).
+END:VEVENT
+BEGIN:VEVENT
+UID:drive-jan14@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Drive: Lethbridge → Pocatello
+DESCRIPTION:10:00 MT leave · ~11:15 Sweetgrass US entry · lunch in the c
+ ar · Great Falls · ~5:15 dinner Butte · Monida Pass after dark · ~10 
+ pm Pocatello (Idaho Falls if tired).\n\nOpen the route in Apple Maps:\nht
+ tps://maps.apple.com/?saddr=Lethbridge%2C%20AB&daddr=Coutts%2C%20AB&daddr
+ =Great%20Falls%2C%20MT&daddr=Butte%2C%20MT&daddr=Pocatello%2C%20ID&dirflg
+ =d
+URL:https://maps.apple.com/?saddr=Lethbridge%2C%20AB&daddr=Coutts%2C%20AB&
+ daddr=Great%20Falls%2C%20MT&daddr=Butte%2C%20MT&daddr=Pocatello%2C%20ID&d
+ irflg=d
+END:VEVENT
+BEGIN:VEVENT
+UID:jan14-leave@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270114T170000Z
+DTEND:20270114T171500Z
+SUMMARY:Leave Lethbridge
+LOCATION:Lethbridge\, AB
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave Lethbridge
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jan14-border@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270114T181500Z
+DTEND:20270114T191500Z
+SUMMARY:Sweetgrass: US entry
+LOCATION:Coutts\, AB
+DESCRIPTION:Passport + paperwork folder. Check your I-94 afterwards.
+END:VEVENT
+BEGIN:VEVENT
+UID:jan14-sleep@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270115T050000Z
+DTEND:20270115T053000Z
+SUMMARY:Check in · Pocatello\, ID
+LOCATION:Pocatello\, ID
+END:VEVENT
+BEGIN:VEVENT
+UID:drive-jan15@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+TRANSP:TRANSPARENT
+SUMMARY:Drive: Salt Lake City → Winnemucca
+DESCRIPTION:8:00 MT leave Pocatello · 10:30–3:30 Salt Lake City (noon o
+ rgan recital) · Elko dinner · ~9 pm PT Winnemucca.\n\nOpen the route in
+  Apple Maps:\nhttps://maps.apple.com/?saddr=Pocatello%2C%20ID&daddr=Templ
+ e%20Square%2C%2050%20W%20North%20Temple%2C%20Salt%20Lake%20City%2C%20UT&d
+ addr=Elko%2C%20NV&daddr=Winnemucca%2C%20NV&dirflg=d
+URL:https://maps.apple.com/?saddr=Pocatello%2C%20ID&daddr=Temple%20Square%
+ 2C%2050%20W%20North%20Temple%2C%20Salt%20Lake%20City%2C%20UT&daddr=Elko%2
+ C%20NV&daddr=Winnemucca%2C%20NV&dirflg=d
+END:VEVENT
+BEGIN:VEVENT
+UID:jan15-leave@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270115T150000Z
+DTEND:20270115T151500Z
+SUMMARY:Leave Pocatello
+LOCATION:Pocatello\, ID
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave Pocatello
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jan15-recital@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270115T190000Z
+DTEND:20270115T193000Z
+SUMMARY:Organ recital\, Tabernacle (free)
+LOCATION:Temple Square\, 50 W North Temple\, Salt Lake City\, UT
+END:VEVENT
+BEGIN:VEVENT
+UID:jan15-sleep@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270116T050000Z
+DTEND:20270116T053000Z
+SUMMARY:Check in · Winnemucca\, NV
+LOCATION:Winnemucca\, NV
+END:VEVENT
+BEGIN:VEVENT
+UID:drive-jan16@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+TRANSP:TRANSPARENT
+SUMMARY:Drive: Over Donner → Cupertino
+DESCRIPTION:7:30 PT leave Winnemucca · ~10:00 Reno: check Caltrans QuickM
+ ap / 800-427-7623 · over Donner midday (chains on under R2) · ~3:30 pm 
+ Cupertino.\n\nOpen the route in Apple Maps:\nhttps://maps.apple.com/?sadd
+ r=Winnemucca%2C%20NV&daddr=Reno%2C%20NV&daddr=Sacramento%2C%20CA&daddr=Cu
+ pertino%2C%20CA&dirflg=d
+URL:https://maps.apple.com/?saddr=Winnemucca%2C%20NV&daddr=Reno%2C%20NV&da
+ ddr=Sacramento%2C%20CA&daddr=Cupertino%2C%20CA&dirflg=d
+END:VEVENT
+BEGIN:VEVENT
+UID:jan16-leave@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270116T153000Z
+DTEND:20270116T154500Z
+SUMMARY:Leave Winnemucca
+LOCATION:Winnemucca\, NV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leave Winnemucca
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jan16-donner@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270116T180000Z
+DTEND:20270116T183000Z
+SUMMARY:Reno: Donner go / no-go
+LOCATION:Reno\, NV
+DESCRIPTION:Caltrans QuickMap or 800-427-7623. If closed\, stay in Reno\; 
+ Jan 17 is spare.
+END:VEVENT
+BEGIN:VEVENT
+UID:jan16-arrive@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART:20270116T233000Z
+DTEND:20270117T000000Z
+SUMMARY:Arrive Cupertino
+LOCATION:Cupertino\, CA
+END:VEVENT
+BEGIN:VEVENT
+UID:spare@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:Spare day · settle in
+END:VEVENT
+BEGIN:VEVENT
+UID:mlk@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+TRANSP:TRANSPARENT
+SUMMARY:US holiday (MLK Day) · try the drive to work
+END:VEVENT
+BEGIN:VEVENT
+UID:apple@trip-c8xq3m7tz
+DTSTAMP:20261201T053525Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+SUMMARY:First day at work
+END:VEVENT
+END:VCALENDAR
